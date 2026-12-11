@@ -1,8 +1,15 @@
-[Level-up your spectra processing skills - read the docs!](https://bitbucket.org/OES_muni/massiveoes/wiki/Home)
-
 # MassiveOES #
 
 Welcome to MassiveOES homepage. MassiveOES is software developed specifically for the analysis of optical emission spectra of plasma discharges, including **batch processing**. Our goal is to focus both experimental and scientific challenges which you will encounter during plasma spectroscopy. The python library is developed by Dr. Jan Vorac and Dr. Petr Synek.
+
+## Successor projects
+
+This repository preserves the original MassiveOES code. If you're starting a new analysis, we recommend looking at these projects first.
+
+- For Python-based simulation and fitting of diatomic emission spectra using the MassiveOES spectral databases, try [Moose](https://github.com/AntoineTUE/Moose).
+- For a graphical application that identifies emission lines, fits molecular spectra, and processes spectra in batches, try [OES Toolbox](https://oes-toolbox.com/).
+
+If you need to revisit an older MassiveOES workflow, modern AI coding assistants appear to be able to help you navigate the legacy Python code and adapt scripts or notebooks to a current environment.
 
 ### If this software helps you with a scientific publication, please cite our articles! As the development of this program is not binded to any specific funding the time and resources we devote to it comes from another projects or our free time.
 
@@ -48,9 +55,6 @@ python setup.py develop
 ```
 
 This will create links in your local python directory.
-
-For details see [here](https://bitbucket.org/OES_muni/massiveoes/wiki/Home).
-
 
 ## Looking for solutions in atomic spectroscopy? ##
 Try [Spectrum Analyzer](http://www.physics.muni.cz/~zdenek/span/) developed by our colleague Dr. Zdeněk Navrátil.
