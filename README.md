@@ -22,6 +22,8 @@ If you need to revisit an older MassiveOES workflow, modern AI coding assistants
 * Voráč, J., Synek, P., Procházka, V., & Hoder, T., (2017).
   State-by-state emission spectra fitting for non-equilibrium plasmas: OH spectra of surface barrier discharge at argon/water interface. [*Journal of Physics D: Applied Physics*, 50(29), 294002 ](https://doi.org/10.1088/1361-6463/aa7570).
 
+**Documentation** (restored from the former Bitbucket wiki) is in the [docs](docs/README.md) folder.
+
 **The current official user interface is based on [jupyter notebook](https://jupyter.org/) and can be found in the file massiveOES_interface.ipynb. To use it, follow the instructions in the file and execute one cell after another.**
 
 Click here for the (outdated) standalone compiled versions for [Windows 7](http://physics.muni.cz/~janvorac/massiveOES_build_for_windows7.zip) and for [Linux](http://physics.muni.cz/~janvorac/massiveOES_linux_x64.zip).
